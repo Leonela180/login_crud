@@ -1,0 +1,71 @@
+/* Improved login visuals */
+body {
+  background: radial-gradient(circle at 10% 10%, #fff7f0 0%, #f0f7ff 25%, #eef9ff 60%, #f6fffb 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  padding-top: 40px;
+}
+
+.card {
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(32, 45, 80, 0.08);
+}
+
+.card .card-body {
+  padding: 1.4rem 1.6rem;
+}
+
+.btn-primary {
+  border-radius: 12px;
+  padding: 10px 16px;
+  font-weight: 700;
+  background-image: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  border: none;
+}
+
+.form-control-lg {
+  border-radius: 10px;
+  padding: 10px 12px;
+  border: 1px solid rgba(100, 110, 140, 0.12);
+}
+
+/* CRUD specific styles */
+.crud-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-create {
+  background-image: linear-gradient(90deg, #34d399 0%, #10b981 100%);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.18);
+}
+
+.btn-logout {
+  background-image: linear-gradient(90deg, #ff7ab6 0%, #ff5a7a 100%);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.card-title {
+  color: #102a43;
+  font-weight: 700;
+}
+
+.card-text {
+  color: #334e68;
+}
+
+.no-items {
+  text-align: center;
+  color: #6b7280;
+  margin-top: 1rem;
+}

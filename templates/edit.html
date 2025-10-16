@@ -1,0 +1,28 @@
+
+{% extends "base.html" %}
+{% block title %}Editar{% endblock %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-8">
+    <div class="card">
+      <div class="card-body">
+        <h4>Editar item</h4>
+        <form method="post">
+          <div class="mb-3">
+            <label class="form-label">Título</label>
+            <input name="title" value="{{ item.title if item }}" required class="form-control">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Descripción</label>
+            <textarea name="description" class="form-control">{{ item.description if item }}</textarea>
+          </div>
+          <div class="d-flex justify-content-between">
+            <a href="{{ url_for('crud') }}" class="btn btn-secondary">Cancelar</a>
+            <button class="btn btn-primary">Guardar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
